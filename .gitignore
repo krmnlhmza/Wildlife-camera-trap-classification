@@ -1,0 +1,31 @@
+# Yarışma verileri ve görseller (GitHub'a yüklenmemeli)
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.zip
+*.tar
+*.gz
+data/
+all data/
+dataset/
+input/
+images/
+
+# Model ağırlıkları ve çıktılar
+*.pt
+*.pth
+*.ckpt
+*.onnx
+outputs/
+checkpoints/
+
+# Python / Jupyter / ortam dosyaları
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
